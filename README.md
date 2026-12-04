@@ -35,8 +35,10 @@ GitHub + Cloudflare Pages（Git 集成方式）。
 
 Cloudflare Pages 项目参数：
 - Production branch：`main`
+- Framework preset：None
 - Build command：留空（纯静态站）
-- Build output directory：`/`（仓库根目录）
+- Build output directory：留空（整个仓库根目录直接发布）
+- Root directory (advanced)：留空（填 `/` 会报 root directory not found）
 
 ## 以后每天的更新
 Claude Code 每天只更新 `data/`：
