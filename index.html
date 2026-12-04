@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="theme-color" content="#0b2f4a"/>
+<link rel="stylesheet" href="./assets/styles.css"/>
+<title>FUNDING DESK</title>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><strong>FUNDING DESK</strong><span>MORNING NOTE</span></div>
+    <div class="controls">
+      <button class="nav-btn" id="prevBtn" aria-label="上一期">‹</button>
+      <select class="date-select" id="dateSelect" aria-label="历史日期"></select>
+      <button class="nav-btn" id="nextBtn" aria-label="下一期">›</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="eyebrow" id="dateLabel">—</div>
+    <h1 id="title">非银资金价格预测</h1>
+    <p class="mainline" id="mainline"></p>
+  </section>
+
+  <section class="quotes" id="quotes"></section>
+
+  <section class="section">
+    <h2 class="section-title">核心判断 <small>TREND</small></h2>
+    <div class="trend"><div class="trend-badge" id="trendBadge"></div><div class="trend-text" id="trendText"></div></div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">情景分析 <small>SCENARIO SWITCH</small></h2>
+    <table class="scenario-table">
+      <thead><tr><th>情景</th><th>概率</th><th>触发条件 / 资金面路径</th><th>早盘价格</th></tr></thead>
+      <tbody id="scenarioBody"></tbody>
+    </table>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">日内节奏 × 明日验证指标 <small>INTRADAY / CHECKLIST</small></h2>
+    <div class="dual">
+      <div class="dual-card"><h3>日内节奏</h3><ul id="intraday"></ul></div>
+      <div class="dual-card"><h3>验证指标</h3><ol id="checklist"></ol></div>
+    </div>
+  </section>
+
+  <div class="switch" id="switch"></div>
+  <div class="note" id="note"></div>
+  <footer class="footer"><span>Research use only</span><span>FUNDING DESK | <span id="footerDate"></span></span></footer>
+</main>
+<script src="./assets/app.js"></script>
+</body>
+</html>

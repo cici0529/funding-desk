@@ -1,0 +1,34 @@
+{
+  "date": "YYYY-MM-DD",
+  "weekday": "MON/TUE/WED/THU/FRI",
+  "title": "当天副标题",
+  "mainline": "主线一句话",
+  "quotes": [
+    {
+      "label": "押信用隔夜",
+      "point": "1.32%",
+      "range": "1.30%—1.34%"
+    }
+  ],
+  "trend": {
+    "badge": "两行以内标签",
+    "text": "核心判断"
+  },
+  "scenarios": [
+    {
+      "name": "基准",
+      "prob": "55%",
+      "tone": "base|tight|loose",
+      "trigger": "触发条件",
+      "price": "价格区间"
+    }
+  ],
+  "intraday": [
+    "时间段：判断"
+  ],
+  "checklist": [
+    "验证指标"
+  ],
+  "switch": "底部交易切换信号",
+  "note": "口径备注"
+}
